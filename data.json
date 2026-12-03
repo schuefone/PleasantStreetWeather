@@ -388,7 +388,7 @@
   "snapshot": {
     "battery_ok": 1,
     "channel": "C",
-    "generated_at": "2026-12-03 01:57:10 PST",
+    "generated_at": "2026-12-03 02:02:25 PST",
     "humidity": 99.0,
     "message_type": "49",
     "model": "Acurite-5n1",
@@ -398,7 +398,7 @@
     "rain_mm": null,
     "rain_ytd_in": 142.293,
     "sensor_id": "1466",
-    "stale_minutes": 0,
+    "stale_minutes": 5,
     "temperature_c": null,
     "temperature_f": 30.2,
     "wind_avg_km_h": null,
